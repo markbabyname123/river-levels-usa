@@ -16,7 +16,7 @@ permissions:
 concurrency: { group: refresh, cancel-in-progress: false }
 env:
   SITE_NAME: "River Levels USA"
-  SITE_URL: "https://river-levels-usa.pages.dev"
+  SITE_URL: "https://riverlevelsusa.com"
   GH_TOKEN: ${{ github.token }}
 
 jobs:

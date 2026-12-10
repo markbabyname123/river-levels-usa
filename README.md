@@ -1,6 +1,6 @@
 # River Levels USA
 
-Live: https://river-levels-usa.pages.dev
+Live: https://riverlevelsusa.com
 
 Owned by Daniel Vahab. Free, no registration, no paid APIs.
 
